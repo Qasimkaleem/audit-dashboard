@@ -20,7 +20,7 @@ interface MetricCardProps {
 }
 
 export function MetricCard({ label, value, iconName, colorClass }: MetricCardProps) {
-  const Icon = ICON_MAP[iconName] || BarChart2;
+  const Icon = ICON_MAP[iconName] || BarChart3;
 
   return (
     <Card className="flex flex-col justify-between p-5 hover:shadow-md transition-shadow">
