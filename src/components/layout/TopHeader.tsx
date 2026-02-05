@@ -51,8 +51,8 @@ export function TopHeader({ onMenuClick }: { onMenuClick?: () => void }) {
             </button>
 
             <div className="md:hidden flex items-center gap-2">
-                <div className="w-8 h-8 bg-red-600 rounded-md flex items-center justify-center font-bold text-white text-xs">T</div>
-                <span className="text-lg font-bold tracking-tight text-gray-900 leading-none">TAHWUL</span>
+                <div className="w-8 h-8 bg-red-600 rounded-md flex items-center justify-center font-bold text-white text-xs">Q</div>
+                <span className="text-lg font-bold tracking-tight text-gray-900 leading-none">My Dashboard</span>
             </div>
 
             {/* Search - Hidden on small mobile, show on tablet+ */}
